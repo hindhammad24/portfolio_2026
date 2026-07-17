@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Competitions</title>
+
+  <link rel="stylesheet" href="sections/board/board.css" />
+  <link rel="stylesheet" href="sections/competetion/competetion.css" />
+  <link rel="stylesheet" href="global/navbar.css">
+</head>
+
+<body>
+
+  <!--Navigation------------------------------------------------>
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="#studio">About Me</a>
+    <a href="projects.html">Projects</a>
+    <a href="competetion.html">Competitions</a>
+    <a href="#">Experience</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <main class="competition-page">
+
+    <section class="competition-intro">
+      <p>Hall of Awards</p>
+      <h1>Competitions</h1>
+    </section>
+
+    <section class="podium-gallery">
+      <!-- LEFT -->
+      <article class="podium-card podium-left" data-brochure="opp">
+        <button class="podium-button">
+          <img src="assets/competetion/opp.png" data-idle="assets/competetion/opp.png"
+            data-active="assets/competetion/oppactive.png" alt="Opportunity Fest 2026 sculpture" />
+        </button>
+
+        <div class="podium-label">
+          <h2>Opportunity Fest 2026</h2>
+          <p>First Ever SIAT Group</p>
+        </div>
+      </article>
+
+      <!-- MIDDLE -->
+      <article class="podium-card podium-center" data-brochure="catalyst">
+        <button class="podium-button">
+          <img src="assets/competetion/catalyst.png" data-idle="assets/competetion/catalyst.png"
+            data-active="assets/competetion/catalystactive.png" alt="Catalyst Competition sculpture" />
+        </button>
+
+        <div class="podium-label">
+          <h2>Catalyst Competition</h2>
+          <p>First Place Winner</p>
+        </div>
+      </article>
+
+      <!-- RIGHT -->
+      <article class="podium-card podium-right" data-brochure="sma">
+        <button class="podium-button">
+          <img src="assets/competetion/sma.png" data-idle="assets/competetion/sma.png"
+            data-active="assets/competetion/smaactive.png" alt="Brandstorm 2025 sculpture" />
+        </button>
+
+        <div class="podium-label">
+          <h2>Brandstorm 2025</h2>
+          <p>Honorary Participation</p>
+        </div>
+      </article>
+
+    </section>
+  </main>
+<section class="board-overlay" id="boardOverlay">
+  <button class="board-close" id="boardClose">×</button>
+
+  <div class="board-stage">
+    <aside class="board-statue">
+      <img id="boardStatueImg" src="" alt="">
+    </aside>
+
+    <div class="design-board" id="designBoard">
+      <!-- JS fills this -->
+    </div>
+  </div>
+</section>
+
+  <script src="sections/board/board.js"></script>
+  <script src="sections/competetion/competetion.js"></script>
+
+</body>
+
+</html>
